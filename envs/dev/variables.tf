@@ -10,7 +10,7 @@ variable "jwt_secret" {
   sensitive   = true
 }
 
-variable "GH_ORG" {
+variable "github_org" {
   description = "GitHub username or organization that owns frontend and backend"
   type        = string
   default     = "zenpharma"

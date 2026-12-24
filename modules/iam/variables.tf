@@ -23,7 +23,7 @@ variable "aws_account_id" {
   type        = string
 }
 
-variable "GH_ORG" {
+variable "github_org" {
   description = "GitHub organization or username that owns frontend and backend"
   type        = string
 }
